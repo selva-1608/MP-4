@@ -4,5 +4,6 @@
 
 
 # OUTPUT:
-<img width="1072" height="757" alt="Screenshot 2026-11-30 001504" src="https://github.com/user-attachments/assets/fcf4e3ec-c724-4281-8c05-95f646049434" />
+<img width="1920" height="1080" alt="Model test 4" src="https://github.com/user-attachments/assets/8d4d578a-633a-4fd7-8646-3ddda0044904" />
+
 
